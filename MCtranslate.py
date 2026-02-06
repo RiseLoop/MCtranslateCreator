@@ -1,6 +1,6 @@
 """
 测试所用运行环境:Python 3.10
-代码编写:B站@我的世界浮流
+代码编写:B站@浮流a
 请注意,translate函数有七个关键字参数,分别是start(起始数)、end(终止数)、step(取数步长,默认为1)、name(记分板名称,默认为test)、endl(每次输出结尾,默认为空,如果想让代码看得更清楚逻辑更清晰,请设置为换行符(\n)!)、coat(是否自带{"rawtext":[]}这个外壳,默认为1,可以填1(是)或0(否))、texts(不同的值所显示的内容,一个列表,有(end-start+1)/step且向下取整项,第k项对应值为start+(k-1)*step时的文字,默认为[str(i) for i in range(start,end+1,step)])
 读完后,请将下方代码的read=0改成read=1"""
 read=1
